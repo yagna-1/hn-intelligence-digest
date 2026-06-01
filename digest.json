@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-05-30T09:48:45.509135+00:00",
+  "total_stories": 7,
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Claude Opus 4.8",
+      "canonical_url": "https://anthropic.com/news/claude-opus-4-8",
+      "url": "https://www.anthropic.com/news/claude-opus-4-8",
+      "hn_url": "https://news.ycombinator.com/item?id=48311647",
+      "score": 1734,
+      "comments": 1350,
+      "relevance_score": 0.9,
+      "why_it_matters": "Claude Opus 4.8 introduces significant improvements in AI capabilities that could enhance product features.",
+      "category": "AI/ML",
+      "key_insight": "New AI model with enhanced capabilities.",
+      "author": "craigmart",
+      "posted_at": "2026-05-28T16:49:14+00:00",
+      "source": "recent"
+    },
+    {
+      "rank": 2,
+      "title": "GitHub bans security researcher who posted zero-day Windows exploits",
+      "canonical_url": "https://tomshardware.com/tech-industry/cyber-security/microsofts-github-bans-security-researcher-who-posted-zero-day-windows-exploits-because-company-ruined-their-life-expert-claims-action-is-vindictive-and-promises-further-retaliation",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/microsofts-github-bans-security-researcher-who-posted-zero-day-windows-exploits-because-company-ruined-their-life-expert-claims-action-is-vindictive-and-promises-further-retaliation",
+      "hn_url": "https://news.ycombinator.com/item?id=48315968",
+      "score": 539,
+      "comments": 251,
+      "relevance_score": 0.8,
+      "why_it_matters": "GitHub's ban on a security researcher raises concerns about vulnerability disclosure practices.",
+      "category": "Security",
+      "key_insight": "Concerns over vulnerability disclosure policies.",
+      "author": "possibilistic",
+      "posted_at": "2026-05-28T21:45:54+00:00",
+      "source": "recent"
+    },
+    {
+      "rank": 3,
+      "title": "SQLite is all you need for durable workflows",
+      "canonical_url": "https://obeli.sk/blog/sqlite-is-all-you-need-for-durable-workflows",
+      "url": "https://obeli.sk/blog/sqlite-is-all-you-need-for-durable-workflows/",
+      "hn_url": "https://news.ycombinator.com/item?id=48326802",
+      "score": 535,
+      "comments": 264,
+      "relevance_score": 0.6,
+      "why_it_matters": "SQLite's capabilities for durable workflows may influence database choices in projects.",
+      "category": "Dev Tools",
+      "key_insight": "SQLite for durable workflows.",
+      "author": "tomasol",
+      "posted_at": "2026-05-29T17:54:50+00:00",
+      "source": "front_page"
+    },
+    {
+      "rank": 4,
+      "title": "Please Use AI",
+      "canonical_url": "https://shawnsmucker.substack.com/p/please-use-ai",
+      "url": "https://shawnsmucker.substack.com/p/please-use-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=48323101",
+      "score": 744,
+      "comments": 379,
+      "relevance_score": 0.5,
+      "why_it_matters": "Encourages teams to integrate AI into their workflows, though lacks specifics.",
+      "category": "AI/ML",
+      "key_insight": "Advocates for AI integration in workflows.",
+      "author": "garycomtois",
+      "posted_at": "2026-05-29T13:50:25+00:00",
+      "source": "recent"
+    },
+    {
+      "rank": 5,
+      "title": "Disagreement among frontier LLMs on real-world fact-checks",
+      "canonical_url": "https://lenz.io/research/llm-disagreement",
+      "url": "https://lenz.io/research/llm-disagreement",
+      "hn_url": "https://news.ycombinator.com/item?id=48307887",
+      "score": 504,
+      "comments": 345,
+      "relevance_score": 0.5,
+      "why_it_matters": "Understanding LLM discrepancies can inform model selection and usage in applications.",
+      "category": "AI/ML",
+      "key_insight": "LLMs may disagree on facts.",
+      "author": "kostaj",
+      "posted_at": "2026-05-28T12:20:19+00:00",
+      "source": "recent"
+    },
+    {
+      "rank": 6,
+      "title": "Volkswagen blocks Home Assistant by requiring client assertion",
+      "canonical_url": "https://github.com/robinostlund/homeassistant-volkswagencarnet/issues/967",
+      "url": "https://github.com/robinostlund/homeassistant-volkswagencarnet/issues/967",
+      "hn_url": "https://news.ycombinator.com/item?id=48319509",
+      "score": 377,
+      "comments": 186,
+      "relevance_score": 0.5,
+      "why_it_matters": "Volkswagen's requirement may impact integration with Home Assistant, affecting IoT projects.",
+      "category": "Dev Tools",
+      "key_insight": "Integration challenges with Home Assistant.",
+      "author": "Kwastie",
+      "posted_at": "2026-05-29T05:45:36+00:00",
+      "source": "recent"
+    },
+    {
+      "rank": 7,
+      "title": "Notes from the Mistral AI Now Summit",
+      "canonical_url": "https://koenvangilst.nl/lab/mistral-ai-now-summit",
+      "url": "https://koenvangilst.nl/lab/mistral-ai-now-summit",
+      "hn_url": "https://news.ycombinator.com/item?id=48325340",
+      "score": 373,
+      "comments": 151,
+      "relevance_score": 0.5,
+      "why_it_matters": "Insights from the Mistral AI Summit could inform future AI strategies and implementations.",
+      "category": "AI/ML",
+      "key_insight": "Insights from AI summit.",
+      "author": "vnglst",
+      "posted_at": "2026-05-29T16:22:01+00:00",
+      "source": "front_page"
+    }
+  ],
+  "themes": [
+    {
+      "theme": "AI/ML",
+      "description": "Trending in AI/ML: Claude Opus 4.8; Please Use AI; Disagreement among frontier LLMs on real-world fact-checks",
+      "story_count": 4,
+      "significance": "Active discussion across 4 stories (avg relevance 0.60).",
+      "related_stories": [
+        48307887,
+        48311647,
+        48323101,
+        48325340
+      ]
+    },
+    {
+      "theme": "Dev Tools",
+      "description": "Trending in Dev Tools: SQLite is all you need for durable workflows; Volkswagen blocks Home Assistant by requiring client assertion",
+      "story_count": 2,
+      "significance": "Active discussion across 2 stories (avg relevance 0.55).",
+      "related_stories": [
+        48319509,
+        48326802
+      ]
+    }
+  ],
+  "metadata": {
+    "sources": [
+      "news.ycombinator.com",
+      "news.ycombinator.com/newest"
+    ],
+    "api": "hn.algolia.com",
+    "model": "gpt-4o-mini",
+    "max_budget_usd": 1.0,
+    "fetched": 604,
+    "noise_filtered": 28,
+    "filtered": 20,
+    "deduplicated": 20,
+    "analyzed": 20,
+    "final": 7,
+    "tokens_used": 2491,
+    "cost_estimate_usd": 0.0008,
+    "errors": []
+  }
+}
